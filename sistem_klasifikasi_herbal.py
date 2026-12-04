@@ -79,9 +79,9 @@ CONFIG = {
     "CLAHE_CLIP": 4.0,
     "CLAHE_TILE": (4, 4),
     "VEIN_STRENGTH": 1.2,
-    "CONF_HIGH": 0.45,          
+    "CONF_HIGH": 0.50,          
     "CONF_LOW": 0.15,          
-    "ENTROPY_THRESHOLD": 1.75
+    "ENTROPY_THRESHOLD": 1.95
 }
 # OOD_THRESHOLD = 31.0
 
