@@ -78,7 +78,7 @@ CONFIG = {
     "VEIN_STRENGTH": 1.2,
     "CONF_HIGH": 0.50,          
     "CONF_LOW": 0.15,          
-    "ENTROPY_THRESHOLD": 1.95
+    "ENTROPY_THRESHOLD": 1.96
 }
 
 # =========================================================
