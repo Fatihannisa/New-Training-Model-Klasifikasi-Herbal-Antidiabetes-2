@@ -63,9 +63,6 @@ def load_ood_profiles():
 interpreter = load_tflite()
 CLASS_MEANS, PRECISION = load_ood_profiles()
 
-# Threshold kandidat awal
-# OOD_THRESHOLD = 31.0
-
 LABELS = [
     "Acalypha siamensis", "Andrographis paniculata", "Cananga odorata", "Capsicum sp", "Catharanthus roseus",
     "Dracaena angustifolia", "Ficus microcarpa", "Flueggea virosa", "Gardenia jasminoides", "Leucaena leucocephala",
@@ -83,7 +80,6 @@ CONFIG = {
     "CONF_LOW": 0.15,          
     "ENTROPY_THRESHOLD": 1.95
 }
-# OOD_THRESHOLD = 31.0
 
 # =========================================================
 # DATABASE HERBAL DINAMIS
